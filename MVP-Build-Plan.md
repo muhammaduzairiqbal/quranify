@@ -1,5 +1,5 @@
 # Quranify — MVP Build Plan (from scratch)
-**For:** Faizan Ahmed & Hafiz Talal Zeb Abbasi's project, via Arsalan
+**For:** Quranify — AI Quran Tutor project
 **Date:** 2026-10-21
 **Decisions locked:** Build from scratch · MVP first · Tech can differ from report if better
 
@@ -32,7 +32,7 @@
 
 | Layer | Report said | We will use | Why it's better |
 |---|---|---|---|
-| Mobile | Flutter 3.38 | **Flutter (keep)** | Best Arabic / Mushaf rendering, Talal already knows it, one codebase for Android+iOS, real APK — not a dev tunnel |
+| Mobile | Flutter 3.38 | **Flutter (keep)** | Best Arabic / Mushaf rendering, the team already knows it, one codebase for Android+iOS, real APK — not a dev tunnel |
 | Backend | FastAPI | **FastAPI (keep)** | Python is mandatory for Whisper ecosystem; async, auto /docs contract |
 | ASR inference | HF Transformers Whisper (PyTorch) | **faster-whisper (CTranslate2)** | Same weights, ~4x faster, ~half VRAM, INT8 runs well on CPU — makes a cheap VPS viable instead of needing a GPU server for MVP |
 | ASR model v0 | Train whisper-small from base | **Start: `basharalrfooh/whisper-small-quran`** — WER 10.1% normal / 9.9% pro, CER 3.3%, trained on EveryAyah (64 reciters, 399k verses) | Better than the report's own fine-tune (WER 12.89%, CER 6.82%) on day 1 with zero training time. Gives us a working MVP immediately |
